@@ -1,4 +1,4 @@
-# PriceWatch
+# DealDuck
 
 Scan a product's barcode, compare its price across sellers, and get alerted when it drops below a price you choose.
 

@@ -9,13 +9,13 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     # SQLite for local development; set to a Postgres URL in production, e.g.
-    # postgresql+psycopg://user:pass@host:5432/pricewatch
-    database_url: str = "sqlite:///./pricewatch.db"
+    # postgresql+psycopg://user:pass@host:5432/dealduck
+    database_url: str = "sqlite:///./dealduck.db"
 
     open_food_facts_base_url: str = "https://world.openfoodfacts.org"
     # Open Food Facts asks API clients to identify themselves.
     # Format: "AppName/Version (contact)". Set USER_AGENT in .env.
-    user_agent: str = "PriceWatch/0.1"
+    user_agent: str = "DealDuck/0.1"
     http_timeout_seconds: float = 10.0
 
 

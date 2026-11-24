@@ -18,7 +18,7 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(
-    title="PriceWatch",
+    title="DealDuck",
     description="Scan a barcode, compare prices across sellers, get alerted on price drops.",
     version="0.1.0",
     lifespan=lifespan,

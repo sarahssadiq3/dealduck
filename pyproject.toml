@@ -1,5 +1,5 @@
 [project]
-name = "pricewatch"
+name = "dealduck"
 version = "0.1.0"
 description = "Scan a barcode, compare prices across sellers, and get alerted when a price drops below your target."
 readme = "README.md"
