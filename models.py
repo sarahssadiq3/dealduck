@@ -11,3 +11,4 @@ class Price:
 class Product:
     barcode: str
     name: str
+    brand: str | None = None   # "a str, or None", and it defaults to None
